@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lily's Homepage</title>
+<title>Lily Y. Guo</title>
 <meta name="claude:search" content="Personal academic homepage of Lily Y. Guo, a physics Ph.D. student at UIUC working on 2D quantum materials and cryogenic quantum transport. One scrolling page with about, publications, talks, teaching, journal club, teaching, gallery and news sections. The hero has an interactive twisted-lattice moiré pattern, and an In the lab section has playable sketches of a 2D crystal stack, flake colour under light, electron energy-loss spectroscopy and a dilution refrigerator; the palette comes from an optical micrograph of a device.">
 <meta name="description" content="Lily Y. Guo, Ph.D. student in Physics at UIUC. Experimental condensed matter physics: 2D quantum materials and cryogenic quantum transport.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -108,7 +108,7 @@ sub{font-size:.7em;line-height:0}
       <li><a href="mailto:yimiaog2@illinois.edu">Email me</a></li>
       <li><a href="mailto:yimiaog2@illinois.edu?subject=CV%20request&body=Hi%20Lily%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20CV.%0A%0AMy%20name%3A%20%0AMy%20affiliation%3A%20%0AReason%20for%20the%20request%3A%20%0A%0AThank%20you.">Request my CV</a></li>
       <li><a href="https://scholar.google.com/citations?hl=en&user=muv9Nv8AAAAJ">Google Scholar</a></li>
-      <li><a href="https://www.linkedin.com/in/yimiao-guo-b92017259">LinkedIn</a></li>
+      <li><a href="https://www.linkedin.com/in/lily-guo-b92017259">LinkedIn</a></li>
     </ul>
   </div>
   <div>
@@ -142,21 +142,8 @@ sub{font-size:.7em;line-height:0}
 </style>
 <section class="band lab" id="lab">
   <h2>In the lab</h2>
-  <p>Four things my work involves, as sketches you can play with. They are illustrations, not measured data.</p>
+  <p>Four things my work involves, as sketches you can play with.<br>They are illustrations, not measured data.</p>
   <div class="lab-grid">
-
-    <figure class="bench">
-      <svg viewBox="0 0 400 250" role="img" aria-label="Side view of a stack of two-dimensional crystals"><g id="stackG"></g></svg>
-      <h3>2D materials</h3>
-      <p id="stackSay" aria-live="polite">Atomically thin crystals, stacked one on another like sheets of paper.</p>
-      <div class="ctl">
-        <button type="button" data-add="hbn">Add hBN</button>
-        <button type="button" data-add="graphene">Add graphene</button>
-        <button type="button" data-add="wte2">Add WTe<sub>2</sub></button>
-        <button type="button" data-add="graphite">Add graphite</button>
-        <button type="button" id="stackUndo">Remove top layer</button>
-      </div>
-    </figure>
 
     <figure class="bench">
       <svg viewBox="0 0 400 250" role="img" aria-label="A flake on a silicon chip as seen in an optical microscope">
@@ -165,11 +152,24 @@ sub{font-size:.7em;line-height:0}
         <polygon id="lightThick" points="150,52 262,40 318,118 222,128 176,96" fill="#cf9"/>
         <g fill="#F3F4EC"><rect x="22" y="22" width="16" height="4"/><rect x="28" y="16" width="4" height="16"/><rect x="362" y="224" width="16" height="4"/><rect x="368" y="218" width="4" height="16"/></g>
       </svg>
-      <h3>Light</h3>
+      <h3>2D materials</h3>
       <p>Under a microscope, a flake's colour gives away its thickness: light reflecting off the flake, the oxide and the silicon interferes. The lower terrace here is half as thick as the upper one.</p>
       <div class="ctl">
         <label for="flake"><span>hBN flake on 285 nm of SiO<sub>2</sub></span> <output id="flakeOut" for="flake">5 nm</output></label>
         <input id="flake" type="range" min="0" max="150" step="1" value="5">
+      </div>
+    </figure>
+
+    <figure class="bench">
+      <svg viewBox="0 0 400 250" role="img" aria-label="Side view of a stack of two-dimensional crystals"><g id="stackG"></g></svg>
+      <h3>2D LEGO</h3>
+      <p id="stackSay" aria-live="polite">Atomically thin crystals, stacked one on another like sheets of paper.</p>
+      <div class="ctl">
+        <button type="button" data-add="hbn">Add hBN</button>
+        <button type="button" data-add="graphene">Add graphene</button>
+        <button type="button" data-add="wte2">Add WTe<sub>2</sub></button>
+        <button type="button" data-add="graphite">Add graphite</button>
+        <button type="button" id="stackUndo">Remove top layer</button>
       </div>
     </figure>
 
@@ -188,7 +188,7 @@ sub{font-size:.7em;line-height:0}
         <text x="388" y="228" text-anchor="end" class="fig-label">Energy loss</text>
       </svg>
       <h3>Electron spectroscopy</h3>
-      <p>In EELS, electrons pass through the sample and give up energy to its excitations. Selecting the scattering angle sets the momentum transfer q, so the loss peak traces out a dispersion.</p>
+      <p>In q-EELS, electrons pass through the sample and give up energy to its excitations. Selecting the scattering angle sets the momentum transfer q, so the loss peak traces out a dispersion.</p>
       <div class="ctl">
         <label for="qval">Momentum transfer q <span>small to large</span></label>
         <input id="qval" type="range" min="0" max="1" step="0.01" value="0.25">
@@ -406,7 +406,14 @@ details p{font-size:1rem;margin:.7rem 0 0}
 
 <section class="band" id="news">
   <h2>News</h2>
-  <div><p class="quiet">Coming up soon.</p></div>
+  <ol class="entries" reversed>
+    <li>
+      <time datetime="2026-12">Dec 2026</time>
+      <div>
+        <h3>New homepage launched</h3>
+      </div>
+    </li>
+  </ol>
 </section>
 
 </main>
@@ -426,7 +433,7 @@ details p{font-size:1rem;margin:.7rem 0 0}
       <ul>
         <li><a href="mailto:yimiaog2@illinois.edu">Email me</a></li>
         <li><a href="https://scholar.google.com/citations?hl=en&user=muv9Nv8AAAAJ">Google Scholar</a></li>
-        <li><a href="https://www.linkedin.com/in/yimiao-guo-b92017259">LinkedIn</a></li>
+        <li><a href="https://www.linkedin.com/in/lily-guo-b92017259">LinkedIn</a></li>
       </ul>
       <small>© 2026 Lily Y. Guo. Last updated: December 23, 2026.</small>
     </div>

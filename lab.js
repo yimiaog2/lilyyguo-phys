@@ -66,7 +66,7 @@ if (typeof document !== 'undefined') (function () {
       graphene: { name: 'Graphene', fill: '#2F2C86', t: 3 },
       wte2: { name: 'WTe\u2082', fill: '#E2B24A', t: 5 }
     };
-    var MAX = 7, layers = ['graphene', 'hbn', 'wte2', 'hbn', 'graphene', 'hbn', 'graphite'];
+    var MAX = 7, layers = ['graphite', 'hbn', 'graphene', 'hbn', 'wte2', 'hbn', 'graphite'];
     function draw() {
       while (g.firstChild) g.removeChild(g.firstChild);
       var cx = 150, hw = 112, hh = 36, y = 198;
